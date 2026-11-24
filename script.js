@@ -1,11 +1,10 @@
-/* =====================================================================
-   HOW TO ADD AN ITEM
+/* 
+   ADD new items:
    Copy one of the blocks below (from { to }, including the comma after it),
-   paste it at the end of the list, and change the words.
+   paste it at the end of the list, and change words.
    - id:    any short name with no spaces. Every item needs a different one.
    - note:  optional. Delete the whole line if you don't need it.
-   - links: one line per store.
-   ===================================================================== */
+   - links: one line per store. */
 
 const ITEMS = [
   {
@@ -25,6 +24,16 @@ const ITEMS = [
     image: "https://www.viviennewestwood.com/dw/image/v2/BJGV_PRD/on/demandware.static/-/Sites-viviennewestwood-master-catalog/default/dwaceba5f0/images/62010359-02R001-_GOLD_001_large.jpg?q=80",
     links: [
       { store: "Vivienne Westwood", url: "https://www.viviennewestwood.com/en-us/women/jewellery/earrings/lorelei-stud-earrings--gold/62010359-02R001--GOLD.html" }
+    ]
+  },
+
+  {
+    id: "ewok-plush",
+    name: "Star Wars Weighted Ewok Plush",
+    price: "$25",
+    image: "https://target.scene7.com/is/image/Target/GUEST_3004fe42-d796-4d88-91dd-e5dfe4814a7c?wid=1200&hei=1200&qlt=80",
+    links: [
+      { store: "Target", url: "https://www.target.com/p/kids-39-star-wars-weighted-ewok-the-disney-collection-by-pillowfort-8482/-/A-95186431#lnk=sametab" }
     ]
   },
   {
