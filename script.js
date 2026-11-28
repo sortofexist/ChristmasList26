@@ -127,7 +127,7 @@ const ITEMS = [
 ];
 
 
-const DATABASE_URL = "https://christmaslist26-77972-default-rtdb.firebaseio.com/";
+const DATABASE_URL = "https://christmaslist26-77972-default-rtdb.firebaseio.com";
 
 
 /* ---------------------------------------------------------------------
