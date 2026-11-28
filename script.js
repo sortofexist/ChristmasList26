@@ -16,9 +16,7 @@ const ITEMS = [
     links: [
       { store: "Amazon", url:"https://www.amazon.com/dp/B09DKYQP8H?lv=shuf&rsd=CMAiO6XaxUVHcqEhiq6%2Fsr3f%2FqmWdZNmrfFr4HNuatg2XeRkR%2Bej9r5mFubyf27fxW2wGwjHc7uhnodzxuYKvgwhsgsTcIdgni9bi75gTelC4p3cRXmSCPUNh1Fslpg%3D&edk=AQIDAHi1lw%2FM8UbbSMD9ScOOFEmBMHMthHeEhqDaQYPJUAX3jQHDIVygwAUqv1MfJqxp2vnAAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMHK7Mue6FIXy%2FyaY9AgEQgDuCCrd18YQc8s6V0m%2F%2B0JzzExlYChjsggAKQ9EdGLiacQFGsMeRwKIRliY4PZyi%2Fvo5HmkZnhtjlrm6IA%3D%3D&social_share=cm_sw_r_cso_cp_apin_dp_E5AGZ0TMY96EVG9NJJWC&channelId=704&ref_=cm_sw_r_cso_cp_apin_dp_E5AGZ0TMY96EVG9NJJWC&plpRedirect=mhFallback&th=1"}
     ]
-  }
-  
-  
+  },
   {
     id: "crossing-chasm",
     name: "Crossing the Chasm by Geoffrey A. Moore",
